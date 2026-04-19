@@ -1,0 +1,24 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.sln.docstates
+
+# База данных SQLite (не нужно хранить в репозитории)
+*.db
+*.db-shm
+*.db-wal
+
+# Файлы сборки
+*.dll
+*.exe
+*.pdb
+*.exe.config
+
+# Временные файлы
+*.tmp
+*.log
+*.swp
